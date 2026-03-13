@@ -1,1 +1,3 @@
-/celsius_to_fahrenheit.exe
+*.exe
+
+.gitignore
